@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>自動遷移</title>
+</head>
+<body>
+
+    <form id="autoForm" action="https://ticket.pia.jp/piasp/rsv/battengirls/battengirls26ofs.jsp" method="POST">
+        <input name="slcd" type="hidden" value="battengirls26ofs">
+        <input name="acpt_no" type="hidden" value="jXoiY2NJu7lnTeDC">
+        <input style="display:none;" type="submit" value="申込画面へ">
+    </form>
+
+    <script>
+        // ページ読み込み完了時にフォームを自動送信
+        window.onload = function() {
+            document.getElementById('autoForm').submit();
+        };
+    </script>
+</body>
+</html>
